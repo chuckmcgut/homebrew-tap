@@ -13,4 +13,9 @@ cask "jolt" do
   app "Jolt.app"
 
   zap trash: "~/Library/Containers/local.jolt.player"
+
+  caveats <<~EOS
+    Jolt is not signed by Apple, so macOS blocks the app until you run this once:
+      xattr -dr com.apple.quarantine #{appdir}/Jolt.app
+  EOS
 end
