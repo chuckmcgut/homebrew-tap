@@ -1,6 +1,6 @@
 cask "estuary" do
-  version "0.1.4"
-  sha256 "0553804edb682976ee9e2855d1611039b9c1bfbe1c4cb264231493251c8c09bb"
+  version "0.1.5"
+  sha256 "5f754ef088de950a0bd2c1a4a927b5e8d57d669ee6aa6ef6f48fd0af1b9da56d"
 
   url "https://github.com/chuckmcgut/homebrew-tap/releases/download/estuary-#{version}/Estuary.tar.xz"
   name "Estuary"
