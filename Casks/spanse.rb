@@ -1,6 +1,6 @@
 cask "spanse" do
-  version "0.3.0"
-  sha256 "ba723a052a672971af8a2457cf9dae236c5fb2bf7d3ec08a28dad47d28b79e85"
+  version "0.3.1"
+  sha256 "3619baa0e67f54691deb57e1f631fa86ebdeaf40b1a98d50a6597180f6d4b13d"
 
   url "https://github.com/chuckmcgut/homebrew-tap/releases/download/spanse-#{version}/spanse.tar.xz"
   name "spanse"
