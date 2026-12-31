@@ -1,8 +1,8 @@
 cask "estuary" do
-  version "0.1.2"
-  sha256 "84e1f0bb47e07f48fecdfd90079b066aafb716cdd74aadf9ae255bb979bbcf6b"
+  version "0.1.3"
+  sha256 "d55da87131b792bcf7b01655edcbbfe04519a02eeb50825692aacc72b3485897"
 
-  url "https://github.com/chuckmcgut/homebrew-tap/releases/download/estuary-#{version}/Estuary.zip"
+  url "https://github.com/chuckmcgut/homebrew-tap/releases/download/estuary-#{version}/Estuary.tar.xz"
   name "Estuary"
   desc "Fast player for the films and shows on your Plex servers"
   homepage "https://github.com/chuckmcgut/homebrew-tap"
