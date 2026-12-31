@@ -1,6 +1,6 @@
 cask "spanse" do
-  version "0.2.1"
-  sha256 "2194ee2827f25add7e2314689ee240024c1b4f34ac57a14c6d80921da2412f81"
+  version "0.3.0"
+  sha256 "ba723a052a672971af8a2457cf9dae236c5fb2bf7d3ec08a28dad47d28b79e85"
 
   url "https://github.com/chuckmcgut/homebrew-tap/releases/download/spanse-#{version}/spanse.tar.xz"
   name "spanse"
@@ -12,6 +12,7 @@ cask "spanse" do
 
   app "spanse.app"
   binary "#{appdir}/spanse.app/Contents/Resources/bin/spanse"
+  service "Compress with spanse.workflow"
 
   zap trash: [
     "~/Library/Application Support/spanse",
@@ -25,5 +26,8 @@ cask "spanse" do
 
     To open archives with a double-click, select one in Finder, choose File > Get Info,
     pick spanse under "Open with", and click Change All. Once for each kind of archive.
+
+    To make archives, right-click files or folders in Finder and choose Quick Actions >
+    Compress with spanse. If it isn't there, switch it on under Quick Actions > Customize.
   EOS
 end
