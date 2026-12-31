@@ -1,8 +1,8 @@
 cask "spanse" do
-  version "0.1.0"
-  sha256 "bc2059b95b28126e1fbd6629831514bb493d0fc4af59029cbfaa284b32818c1e"
+  version "0.2.0"
+  sha256 "683b1fd4e130c0e6677d7ad498717a5a261c93e9471b191d95599f729c9fd2ec"
 
-  url "https://github.com/chuckmcgut/homebrew-tap/releases/download/spanse-#{version}/spanse.zip"
+  url "https://github.com/chuckmcgut/homebrew-tap/releases/download/spanse-#{version}/spanse.tar.xz"
   name "spanse"
   desc "Expands and makes zip, tar, zst, xz, gz, br and lzma archives"
   homepage "https://github.com/chuckmcgut/homebrew-tap"
