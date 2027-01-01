@@ -1,9 +1,9 @@
 cask "jolt" do
   os macos: "Jolt", linux: "jolt-linux-x86_64"
 
-  version "0.5.0"
-  sha256 arm:          "c097a661a3451b743fcb8cdfe4367219e68d773495dfac823c592d8bfd2ada9b",
-         x86_64_linux: "28da944cec49f7c0705eb29f51dc8ac921f91d6ea8792a65ad214915a920c58a"
+  version "0.5.1"
+  sha256 arm:          "787ee6a9a81ed5ebdf3f0fa3212d9186671f1b3273690fcc1b465679fe4c8334",
+         x86_64_linux: "875d6eadd9506392f36beeb022c467ad9c16d9c7a22148ce43d964d904bf6e56"
 
   on_macos do
     depends_on arch: :arm64
