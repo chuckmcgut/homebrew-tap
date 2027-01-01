@@ -1,6 +1,6 @@
 cask "peek" do
-  version "0.5.0"
-  sha256 "2c6026780114cf423170615043b4381435f14f48e1d6eda036862c3da9fb3f53"
+  version "0.5.1"
+  sha256 "1ebda860028c8a7bba011e3439d43b85639b4cf59d51c2374d879c5b3bc383f3"
 
   url "https://github.com/chuckmcgut/homebrew-tap/releases/download/peek-#{version}/Peek.tar.xz"
   name "Peek"
