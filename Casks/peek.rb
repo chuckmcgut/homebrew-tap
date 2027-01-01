@@ -1,8 +1,8 @@
 cask "peek" do
-  version "0.4.3"
-  sha256 "dcdadfa221f0fc808002a0f11c6ae5d7621c9bcd5787e02869676bc32c1b0ce6"
+  version "0.5.0"
+  sha256 "2c6026780114cf423170615043b4381435f14f48e1d6eda036862c3da9fb3f53"
 
-  url "https://github.com/chuckmcgut/homebrew-tap/releases/download/peek-#{version}/Peek.zip"
+  url "https://github.com/chuckmcgut/homebrew-tap/releases/download/peek-#{version}/Peek.tar.xz"
   name "Peek"
   desc "Fast image viewer for photos, camera raws and FITS"
   homepage "https://github.com/chuckmcgut/homebrew-tap"
@@ -17,7 +17,7 @@ cask "peek" do
 
   caveats <<~EOS
     Peek is not signed by Apple, so macOS blocks the app and the peek command
-    until you run this once:
+    until you run this. Run it again after every update:
       xattr -dr com.apple.quarantine #{appdir}/Peek.app
   EOS
 end
