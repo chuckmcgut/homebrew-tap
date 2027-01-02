@@ -1,9 +1,9 @@
 cask "estuary" do
   os macos: "Estuary", linux: "estuary-linux-x86_64"
 
-  version "0.1.11"
-  sha256 arm:          "bbee4fd44db851c71e17869fcf610ef43002b88166350bdc7e62be352b8b49d2",
-         x86_64_linux: "6f71458cb49a0fed0a611a782945fba285ed40fcb74b8e28d598ad08b11737b8"
+  version "0.1.12"
+  sha256 arm:          "8be1d2fcfd4672482f029230ac9ee361569e4991d96342484429f6a610eacd5c",
+         x86_64_linux: "7d4dd8bbaa3025186e543cf3c7da14c3b252d2315ab7ead299b06c249d09fa24"
 
   on_macos do
     depends_on arch: :arm64
